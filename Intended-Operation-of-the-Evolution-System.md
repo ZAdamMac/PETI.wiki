@@ -11,3 +11,5 @@ A routine should calculate which of several evoltions should happen:
 - If the above criteria are not met at all, the `low_evo` stage is triggered, regardless of whether or not the secret evolutions flag is set.
 
 In all cases, the device should register an alert, activate the screen (if deactivated), and play through an animation loop dynamically generated for the evolution in question.
+
+Currently, the operation of the secret evolutions flag is to check the state (not an interrupt, but actually check the state) of a potential 0-ohm resister on an otherwise unused pin. This document should be updated when that pin is selected.
