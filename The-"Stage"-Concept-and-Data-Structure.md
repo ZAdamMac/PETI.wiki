@@ -4,6 +4,7 @@ This allows some pet forms to be "reborn" or to be terminal as the developer des
 
 At present, the hope is to implement the following items in order to support planned features:
 - an ID, unique to the stage as a reference point.
+- `phase` - integer number describing the phase-of-life of the character for animation purposes.
 - bit/bool `size` which controls if the character is represented by a single char or a 2x2 grid of chars.
 - `animation`, a char array that shows up to two frames of idle animation. The frames will replace each other on screen refresh.
 - `Face Right`, a char array that shows the character facing to the right. This is to be used for the demonstrator game.
