@@ -14,3 +14,22 @@ At present, the hope is to implement the following items in order to support pla
 - `low_evo`, the ID of the stage this pet evolves into if the evolution mechanism determines the "low" criteria is met.
 - `secret_evo`, if the secret evolutions criteria are met, this functionally replaces high_evo
 - `stage length`, an integer number of days this stage lasts before the evolution mechanism triggers.
+
+This data is stored in a struct for each individual stage:
+```c
+typedef struct Stage{
+    int stage_id; // This is just an ID, it doesn't get used but it's there to make the file more readable.
+    int phase; // Integer controls which metanim applies from the various metanimation sets. 0 for egg, 1 for baby, 2 for teen, 3 for adult, 4 for senior, 5 for final.
+    int size; // 1 for a 1x1 character, 4 for a 2x2 character. If adding a new size the size of animation also needs to be adjusted
+    const char animation[2][4];  // array, up to two frames, animating based on cells from the 16x16 font
+    char *faceRight; // array, up to one frame, animating based on cells from the 16x16 font
+    char *animationEating[2]; //// array, up to two frames, animating based on cells from the 16x16 font
+    int rateHF; // Byte controls the hunger and fun degredation rates
+    int highEvo; // If the high evolution condition is met, the new stage ID becomes whatever is set for this value.
+    int lowEvo;  // If the high evolution condition is not met, we go here.
+    int secretEvo; // If there is a secret evolution condition, we go here instead.
+    int stageLength; // integer number of days before the next evolution.
+} Stage;
+```
+
+What's more, the file `lib/game/evo_data.h` exposes an array of such structures where each structure is defined as a new member of that array. Pay careful attention to the order of this array as new evolutions are placed into the flow as the index position in the array will be the stage ID.
