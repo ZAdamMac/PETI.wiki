@@ -55,7 +55,11 @@ Metanimations rely currently on a very simple syntax:
 
 The function that parses these strings will do the following while iterating over the strings in the current frame:
 - If the character is `-`, a blank space will be printed.
+- If the character is `_`, a blank space will be printed in full black (v 0.0.2 or later)
 - If the character is `0`, the next character from the relevant species animation will be printed.
+- If the character is `1`, the next character from the relevant species animation will be printed, as though the full animation has been mirrored horizontally (a left-facing design now faces right) (v 0.0.2 or later)
+- If the character is `2`, the next character will be displayed in inverse color (v 0.0.2 or later)
+- If the character is `3`, both 1 and 2 are applied (v 0.0.2 or later)
 
 These animations are referenced based on the `stage.phase` property, taking that value as the index from SCENES_metanimations to pull. This allows currently for only one metanimation per age of life.
 
