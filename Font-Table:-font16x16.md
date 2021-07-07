@@ -99,22 +99,22 @@ The large font for PETI, sometimes called the "display font" or "graphics font",
 |0x5D|Darumite Mouth Open|
 |0x5E|Darumite Face Right Top Left|
 |0x5F|Darumite Face Right Top Right|
-|0x60||
-|0x61||
-|0x62||
-|0x63||
-|0x64||
-|0x65||
-|0x66||
-|0x67||
-|0x68||
-|0x69||
-|0x6A||
-|0x6B||
-|0x6C||
-|0x6D||
-|0x6E||
-|0x6F||
+|0x60|Lorgesquid Top Left|
+|0x61|Lorgesquid Top Middle|
+|0x62|Lorgesquid Top Right|
+|0x63|Lorgesquid Middle Left|
+|0x64|Largesquid Frame 1 Middle Middle|
+|0x65|Lorgesquid Middle Right|
+|0x66|Lorgesquid Frane 1 Lower Left|
+|0x67|Lorgesquid Frame 1 Lower Middle|
+|0x68|Lorgesquid Frame 1 Lower Right|
+|0x69|Lorgesquid Frame 2 Lower Left|
+|0x6A|Lorgesquid Frame 2 Lower Right|
+|0x6B|Lorgesquid Open Mouth|
+|0x6C|Lorgesquid Frame 2 Lower Middle|
+|0x6D|Lorgesquid Middle Face Right|
+|0x6E|Lorgesquid Middle Right Face Right|
+|0x6F|Lorgesquid faceright lower right|
 |0x70||
 |0x71||
 |0x72||
