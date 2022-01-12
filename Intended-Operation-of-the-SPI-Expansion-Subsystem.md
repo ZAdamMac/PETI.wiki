@@ -6,4 +6,4 @@ The PETI Development Kit Rear Expansion Board provides a second position to atta
 
 During HW initialization, PETI should lower the chip select for the EXP_SPI bus and send an interrogation message to MOSI. If a device is present, it should respond with a unique identifier. Thereafter, the firmware should enact whatever special handling is needed for that accessory.
 
-This is a stretch goal on top of a toy project. It's the lowest current priority item for implementation.
+This is a stretch goal on top of a toy project. It's the lowest current priority item for implementation. Likely, this will need to be developed and implemented throughout every scene in the firmware and is more intended to be available as an additional level of hackability for the end user than it is intended to allow us to create a series of officially-supported peripherals.
