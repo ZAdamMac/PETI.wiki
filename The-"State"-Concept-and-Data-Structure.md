@@ -11,4 +11,5 @@ The following variables all need to be tracked for gameplay to be meaningful and
 - Naughty, a byte functionally bounded to `100`, which is the chance of the pet "misbehaving" (throwing a meaningless alert)
 - ID, a character specifying which stage of life the pet is in.
 - Health_Byte, a byte used to hold various "health" elements used to calculate the result of the function determining if a pet should be set as sick, including tracking how "dirty" and "heavy" the pet is.
+  - Lowest two bits used to indicate number of times the pet has pooped, to a maximum of 4, since the last time it was bathed.
 - screen, an integer value describing what screen we are on, whether it is the default/idle screen, clock display, or a specific menu, etc.
