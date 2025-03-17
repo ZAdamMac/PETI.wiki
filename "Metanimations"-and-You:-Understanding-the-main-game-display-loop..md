@@ -60,6 +60,7 @@ The function that parses these strings will do the following while iterating ove
 - If the character is `1`, the next character from the relevant species animation will be printed, as though the full animation has been mirrored horizontally (a left-facing design now faces right) (v 0.0.2 or later)
 - If the character is `2`, the next character will be displayed in inverse color (v 0.0.2 or later)
 - If the character is `3`, both 1 and 2 are applied (v 0.0.2 or later)
+- If the character is `@`, this will be printed as a blank space, but serve as the root for the status icons (v 0.5.0 and later)
 
 These animations are referenced based on the `stage.phase` property, taking that value as the index from SCENES_metanimations to pull. This allows currently for only one metanimation per age of life.
 
